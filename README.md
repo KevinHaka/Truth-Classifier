@@ -29,6 +29,6 @@ Open `examples/test_pipeline.ipynb` in Visual Studio Code or Jupyter Notebook to
 ## Project structure
 
 - `truth_classifier/pipeline.py`: Machine learning pipeline code
-- `examples/data.csv`: Test data
+- `examples/data.csv`: Data
 - `examples/model.joblib`: Trained model
 - `examples/test_pipeline.ipynb`: Notebook with examples.
