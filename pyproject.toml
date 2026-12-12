@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "truth-classifier"
+version = "0.1.0"
+description = "Binary truthfulness classifier with minimal counterfactual modification"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+
+dependencies = [
+    "pandas>=3.0.5",
+    "joblib>=1.6.0",
+    "scikit-learn>=1.10.0"
+]
+
+authors = [
+    { name = "Kevin Haka", email = "kevihaka@gmail.com" }
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
